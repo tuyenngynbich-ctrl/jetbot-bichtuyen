@@ -1,0 +1,6 @@
+{
+  "name": "JetBot 3D AprilTag Studio",
+  "description": "Mô phỏng 3D robot Waveshare JetBot gắn RPLIDAR A1 và thử thách mê cung AprilTag theo giáo trình CMU11-JETBOT (Tiết 25–34).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
